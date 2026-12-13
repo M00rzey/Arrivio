@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Route &amp; transport · Arrivio</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="../css/transport.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/plan.js"></script>
+  <script defer src="../js/event-store.js"></script>
+  <script defer src="../js/transport.js"></script>
+  <script defer src="../js/ringing.js"></script>
+</head>
+<body>
+  <div class="phone">
+    <div class="status" aria-hidden="true">
+      9:41
+      <span class="signal"><i></i><i></i><i></i></span>
+      <img src="../assets/transport/Wifi.svg" alt="">
+      <span class="battery"></span>
+    </div>
+    <main>
+      <header>
+        <div class="eyebrow">
+          <a href="home.html" class="back quiet" aria-label="Back to Home"><img src="../assets/transport/Back.svg" alt=""></a>
+          Arrivio &nbsp;/&nbsp; Route preview
+          <a href="muse.html" class="muse-shortcut compact"><img src="../assets/transport/MuseSparkle.svg" alt="">Muse</a>
+        </div>
+        <h1>Route &amp; transport</h1>
+        <p id="summary"></p>
+      </header>
+      <section class="trip">
+        <div class="map">
+          <img src="../assets/transport/RouteIntersectionsAndCongestionSegment.svg" alt="">
+          <span>Simulated route</span><span id="origin"></span><span id="destination"></span>
+        </div>
+        <div class="caption"><strong></strong><span id="arrival"></span></div>
+      </section>
+      <details>
+        <summary>How estimates work</summary>
+        <p>Time, fare and CO₂ are sample values for one trip. Your wake-up estimate includes travel, preparation, breakfast and your arrival buffer. Smart timing adjusts the first alarm by the change in travel time. Shifts over 5 minutes require confirmation.</p>
+      </details>
+      <div class="columns labels"><span>Mode</span><span>Time</span><span>Cost</span><span>CO₂e</span></div>
+      <div id="routes"></div>
+      <p id="hint" aria-live="polite">Sample estimates per trip. Tap a route to preview a new wake-up time.</p>
+    </main>
+    <footer><button class="secondary" id="keep">Keep car route</button></footer>
+    <nav aria-label="Main navigation">
+      <a href="home.html"><span><img src="../assets/transport/Home.svg" alt=""></span>Home</a>
+      <a href="schedule.html"><span><img src="../assets/transport/Cal.svg" alt=""></span>Schedule</a>
+      <a href="events.html" aria-current="page"><span><img src="../assets/transport/List.svg" alt=""></span>Events</a>
+      <a href="alarm.html"><span><img src="../assets/transport/AlarmClock.svg" alt=""></span>Alarm</a>
+      <a href="preferences.html"><span><img src="../assets/transport/User.svg" alt=""></span>Profile</a>
+    </nav>
+    <div class="home" aria-hidden="true"></div>
+  </div>
+</body>
+</html>

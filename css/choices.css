@@ -1,0 +1,11 @@
+.progress { display: flex; gap: 6px; }
+.progress i { flex: 1; height: 4px; border-radius: 2px; background: #51403d; }
+.saved .progress i { background: #e8e0e1; }
+aside { background: #ede5df; }
+[role=switch] { gap: 12px; }
+[role=switch]::after { flex-shrink: 0; }
+h1:focus { outline: none; }
+dialog { --duration: 240ms; }
+@media (prefers-reduced-motion: no-preference) {
+  .saved main, .saved footer { animation: appear 180ms ease-out; }
+}

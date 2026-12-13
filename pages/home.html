@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home · Arrivio</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="../css/home.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/plan.js"></script>
+  <script defer src="../js/event-store.js"></script>
+  <script defer src="../js/maps-local.js"></script>
+  <script defer src="../js/maps-config.js"></script>
+  <script defer src="../js/maps.js"></script>
+  <script defer src="../js/home.js"></script>
+  <script defer src="../js/ringing.js"></script>
+</head>
+<body>
+  <div class="phone">
+    <div class="status" aria-hidden="true">
+      9:41
+      <span class="signal"><i></i><i></i><i></i></span>
+      <img src="../assets/Wifi.svg" alt="">
+      <span class="battery"></span>
+    </div>
+    <main>
+      <header>
+        <div class="eyebrow">Arrivio &nbsp;/&nbsp; Home
+          <a class="muse-shortcut" href="muse.html"><img src="../assets/nav/Muse.svg" alt="">Muse</a>
+        </div>
+        <h1><span id="greeting">Hello</span>, <span id="name">Alex</span></h1>
+        <p>No upcoming events. Add one to plan your trip.</p>
+      </header>
+      <button class="alarm" hidden>
+        <img src="../assets/home/DawnContours.svg" alt="">
+        <span class="eyebrow">Smart alarm</span>
+        <b id="wake"></b>
+        <span class="event"></span>
+        <span class="times">
+          <span>Leave home<b id="leave"></b></span>
+          <span id="arrival">Arrive · 10 min early<b id="arrive"></b></span>
+        </span>
+        <span class="pill">Review alarm ›</span>
+      </button>
+      <button class="card commute" hidden>
+        <span class="map">
+          <img src="../assets/home/RouteIntersectionsAndCongestionSegment.svg" alt="">
+          <span class="pill"></span>
+          <span class="pill"></span>
+        </span>
+        <span class="eyebrow"></span>
+        <b></b>
+        <span class="pill"></span>
+        <img src="../assets/home/ReviewForecast.svg" alt="">
+      </button>
+      <a href="routine.html?from=home" class="card morning" hidden>
+        <span class="icon"><img src="../assets/home/GetReady.svg" alt=""></span>
+        <span>Get ready<b id="prep">30 min</b></span>
+        <span class="icon"><img src="../assets/home/Breakfast.svg" alt=""></span>
+        <span>Breakfast<b id="meal">15 min</b></span>
+        <img src="../assets/home/ScheduleArrow.svg" alt="">
+      </a>
+      <div class="pair">
+        <a class="action secondary" href="alarm-preview.html">Alarm preview</a>
+        <a class="action secondary" href="offline.html">Offline preview</a>
+      </div>
+      <div class="pair home-actions">
+        <a class="action" href="event-editor.html?from=home">+ Add event</a>
+        <a class="action quiet" href="muse.html">Ask Muse</a>
+      </div>
+    </main>
+    <nav aria-label="Main navigation">
+      <button disabled aria-current="page"><span><img src="../assets/home/Home.svg" alt=""></span>Home</button>
+      <a href="schedule.html"><span><img src="../assets/home/Cal.svg" alt=""></span>Schedule</a>
+      <a href="events.html"><span><img src="../assets/home/List.svg" alt=""></span>Events</a>
+      <a href="alarm.html"><span><img src="../assets/nav/Alarm.svg" alt=""></span>Alarm</a>
+      <a href="preferences.html"><span><img src="../assets/home/User.svg" alt=""></span>Profile</a>
+    </nav>
+    <div class="home" aria-hidden="true"></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Routine setup · Arrivio</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/account.css">
+  <link rel="stylesheet" href="../css/routine.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/routine.js"></script>
+  <script defer src="../js/event-store.js"></script>
+  <script defer src="../js/plan.js"></script>
+  <script defer src="../js/ringing.js"></script>
+</head>
+<body>
+  <div class="phone">
+    <div class="status" aria-hidden="true">
+      9:41
+      <span class="signal"><i></i><i></i><i></i></span>
+      <img src="../assets/Wifi.svg" alt="">
+      <span class="battery"></span>
+    </div>
+    <main>
+      <header>
+        <nav><a href="profile.html" aria-label="Back to profile"><img src="../assets/Back.svg" alt=""></a>SETUP &nbsp;/&nbsp; 02 OF 03</nav>
+        <h1>Routine setup</h1>
+        <p>Make time for your morning.</p>
+      </header>
+      <section aria-label="Routine durations">
+        <div class="progress" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="duration" data-key="preparation">
+          <h2>Preparation time</h2>
+          <div class="controls">
+            <button class="secondary" aria-label="Decrease preparation time by 5 minutes">−</button>
+            <output>30 min</output>
+            <button class="quiet" aria-label="Increase preparation time by 5 minutes">+</button>
+          </div>
+        </div>
+        <div class="duration" data-key="breakfast">
+          <h2>Breakfast / meal time</h2>
+          <div class="controls">
+            <button class="secondary" aria-label="Decrease breakfast / meal time by 5 minutes">−</button>
+            <output>15 min</output>
+            <button class="quiet" aria-label="Increase breakfast / meal time by 5 minutes">+</button>
+          </div>
+        </div>
+        <div class="duration" data-key="buffer">
+          <h2>Extra arrival buffer</h2>
+          <div class="controls">
+            <button class="secondary" aria-label="Decrease extra arrival buffer by 5 minutes">−</button>
+            <output>10 min</output>
+            <button class="quiet" aria-label="Increase extra arrival buffer by 5 minutes">+</button>
+          </div>
+        </div>
+        <aside>
+          <h2>Your routine summary</h2>
+          <dl>
+            <div><dt>Before departure</dt><dd id="departure">45 min</dd></div>
+            <div><dt>At your destination</dt><dd id="arrival">10 min</dd></div>
+          </dl>
+          <p>Travel time is added for each route.</p>
+        </aside>
+      </section>
+    </main>
+    <footer><button id="save">Save routine &amp; continue</button></footer>
+    <div class="home" aria-hidden="true"></div>
+  </div>
+</body>
+</html>

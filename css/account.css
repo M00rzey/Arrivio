@@ -1,0 +1,58 @@
+main { padding: 9px 20px 20px; --ice: #eee6eb; }
+nav, nav a, strong, .field, .eye, [role=switch] { display: flex; align-items: center; }
+nav { gap: 9px; font: 700 10px/13px Inter; letter-spacing: 1.2px; color: #51403d; }
+nav a { width: 32px; height: 34px; padding: 8px 7px 9px; background: var(--ice); border-radius: 16px; }
+nav a:active { filter: brightness(.9); }
+h1 { margin: 4px 0; font: 600 32px/43px Inter; letter-spacing: -1.216px; }
+p, small { margin: 0; color: #72676f; font: 400 12px/16px Inter; }
+header p { font-size: 13px; line-height: 17px; }
+section { display: grid; gap: 11px; margin-top: 17px; font: 600 12px/16px Inter; }
+main button { background: transparent; color: inherit; box-shadow: none; padding: 0; }
+.field {
+  margin-top: 4px;
+  justify-content: space-between;
+  height: 45px;
+  padding: 0 4px 0 12px;
+  background: var(--white);
+  border: 1px solid #e8e0e1;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px #51403d14;
+  font: 500 13px/17px Inter;
+}
+.field input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  outline: none;
+}
+.field:focus-within { outline: 2px solid var(--navy); outline-offset: 2px; }
+.eye { width: 42px; height: 42px; justify-content: center; }
+.eye[aria-pressed=true] { background: var(--ice); }
+[role=switch] { height: auto; justify-content: space-between; padding: 7px 0; text-align: left; }
+small { display: block; margin-top: 3px; }
+[role=switch]::after {
+  content: '';
+  width: 43px;
+  height: 26px;
+  border-radius: 13px;
+  background: radial-gradient(circle at 13px center, var(--white) 9.5px, transparent 10px) #e8e0e1;
+}
+[aria-checked=true]::after {
+  background: radial-gradient(circle at 30px center, var(--white) 9.5px, transparent 10px) var(--navy);
+}
+.quiet { background: var(--ice); color: #51403d; }
+aside { background: var(--ice); padding: 12px 15px; border-radius: 22px; }
+strong { gap: 7px; margin-bottom: 5px; font: 700 13px/17px Inter; }
+
+#account-status, .account-dialog [role=alert] { color:#a43742; }
+#account-status.success { color:#356352; }
+#account-status:empty, .account-dialog [role=alert]:empty { display:none; }
+.account-dialog { max-height:90dvh; overflow:auto; background:var(--white); color:var(--navy); }
+.account-dialog[open], .account-dialog form { display:grid; gap:12px; font:600 13px/17px Inter; }
+.account-dialog h2 { margin:0; font:700 22px/28px Inter; }
+.account-dialog p { margin:0; font:400 14px/20px Inter; }

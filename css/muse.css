@@ -1,0 +1,90 @@
+header { margin-bottom: 6px; }
+header .eyebrow { justify-content: flex-start; gap: 9px; }
+header .action { width: 32px; height: 34px; border-radius: 16px; padding: 8px 8px 9px 7px; }
+h2, p { margin: 0; }
+.prompt {
+  position: relative;
+  min-height: 147px;
+  padding: 16px;
+  background: var(--navy);
+  color: var(--white);
+  border-radius: 22px;
+  box-shadow: 0 5px 14px #51403d21;
+}
+.prompt img { position: absolute; top: 11px; right: 12px; }
+.prompt .eyebrow { color: #b79d9b; letter-spacing: .8px; }
+.prompt h2 { margin: 11px 0 6px; font: 700 26px/33px Inter; letter-spacing: -.78px; }
+.prompt p { color: #e2d2d4; font: 500 13px/17px Inter; }
+.example, aside {
+  display: grid;
+  gap: 10px;
+  align-items: start;
+  min-height: 70px;
+  border-radius: 22px;
+}
+.example, .message { box-shadow: 0 2px 8px #51403d14; }
+.example {
+  grid-template-columns: 35px 1fr 15px;
+  height: auto;
+  padding: 10px 13px 10px 11px;
+  text-align: left;
+  font: 600 13px/17px Inter;
+}
+.example .eyebrow { letter-spacing: .8px; margin-bottom: 6px; }
+.example > img { margin-top: 13px; }
+.badge { width: 35px; height: 35px; padding: 8px; border-radius: 50%; background: var(--white); }
+.example .badge { margin-top: 4px; background: var(--ice); }
+main { grid-template-rows: max-content max-content max-content minmax(65px, 1fr) max-content; padding-bottom: 4px; }
+label { display: grid; grid-template-rows: 16px 1fr; min-width: 0; font: 600 12px/16px Inter; }
+.message {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  min-height: 0;
+  margin-top: 4px;
+  padding: 12px;
+  background: var(--white);
+  border: 1px solid var(--brown);
+  border-radius: 16px;
+}
+textarea { resize: none; height: 100%; min-width: 0; flex: 1; padding: 0; border: none; background: transparent; color: inherit; font: 500 13px/17px Inter; }
+aside { align-items: center; grid-template-columns: 35px 1fr; padding: 10px 15px 10px 12px; background: #ede5df; }
+aside h2 { font: 700 14px/18px Inter; }
+aside p { margin-top: 3px; font: 500 11px/14px Inter; color: #594944; }
+footer { grid-template-columns: 1fr; }
+@media (max-width: 350px) {
+  .prompt h2 { font-size: 22px; }
+  .prompt img { right: 5px; }
+  .prompt p, textarea { font-size: 12px; }
+}
+@media (max-height: 790px) {
+  main { gap: 8px; }
+  header { margin: 0; }
+  .prompt { overflow: hidden; min-height: 0; padding: 12px 16px; }
+  .prompt img { top: 50%; transform: translateY(-50%) scale(.82); }
+  .prompt h2 { margin: 4px 0; font-size: 21px; line-height: 25px; }
+  .example, aside { min-height: 0; padding-block: 8px; }
+  .example .eyebrow { margin-bottom: 2px; }
+  .example .badge { margin: 0; }
+}
+@media (max-height: 675px) {
+  main { gap: 5px; padding-block: 4px; }
+  header { display: grid; grid-template-columns: 32px 1fr; column-gap: 9px; align-items: center; }
+  header .eyebrow { font-size: 0; gap: 0; letter-spacing: 0; }
+  header p { grid-column: 1 / -1; }
+  h1 { font-size: 23px; line-height: 26px; margin: 2px 0; }
+  .prompt { padding: 8px 12px; }
+  .prompt h2 { font-size: 18px; line-height: 21px; margin: 2px 0; }
+  .prompt h2 br { display: none; }
+  .prompt img { transform: translateY(-50%) scale(.55); right: -14px; }
+  .example, aside { padding-block: 5px; }
+  .example { font-size: 11px; line-height: 14px; }
+  .example > img { margin-top: 10px; }
+  .message { padding-block: 8px; }
+}
+@media (max-height: 675px) {
+  header .eyebrow { display: contents; }
+  header { grid-template-columns: 32px minmax(0,1fr) 74px; }
+  header h1 { grid-column: 2; grid-row: 1; }
+  header .muse-shortcut { grid-column: 3; grid-row: 1; }
+}

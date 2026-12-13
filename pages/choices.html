@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your data choices · Arrivio</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/account.css">
+  <link rel="stylesheet" href="../css/choices.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/choices.js"></script>
+  <script defer src="../js/event-store.js"></script>
+  <script defer src="../js/plan.js"></script>
+  <script defer src="../js/ringing.js"></script>
+</head>
+<body>
+  <div class="phone">
+    <div class="status" aria-hidden="true">
+      9:41
+      <span class="signal"><i></i><i></i><i></i></span>
+      <img src="../assets/Wifi.svg" alt="">
+      <span class="battery"></span>
+    </div>
+    <main>
+      <header>
+        <nav><a href="routine.html" aria-label="Back to routine"><img src="../assets/Back.svg" alt=""></a>SETUP &nbsp;/&nbsp; 03 OF 03</nav>
+        <h1 tabindex="-1">Your data choices</h1>
+        <p>All choices are optional and off to start.</p>
+      </header>
+      <section aria-label="Optional data choices">
+        <div class="progress" aria-hidden="true"><i></i><i></i><i></i></div>
+        <aside hidden>
+          <strong><img src="../assets/Check.svg" alt="">Saved for this preview</strong>
+          <p>Your selections are reflected in Settings &amp; privacy.</p>
+        </aside>
+        <button role="switch" aria-checked="false" data-choice="location">
+          <span>Location access<small>Only used to plan a commute. No background tracking.</small></span>
+        </button>
+        <button role="switch" aria-checked="false" data-choice="notifications">
+          <span>Notifications<small>Alarm reminders and changes to your plan.</small></span>
+        </button>
+        <button role="switch" aria-checked="false" data-choice="calendar">
+          <span>Calendar access<small>Import selected events, or keep entering them manually.</small></span>
+        </button>
+        <button role="switch" aria-checked="false" data-choice="muse">
+          <span>Share requests with Muse AI<small>Share selected details for parsing. Review before saving.</small></span>
+        </button>
+        <p>Review or delete saved data in Settings &amp; privacy.</p>
+      </section>
+    </main>
+    <footer>
+      <button id="save">Save choices &amp; open home</button>
+      <button class="secondary" id="skip">Skip for now</button>
+    </footer>
+    <div class="home" aria-hidden="true"></div>
+  </div>
+</body>
+</html>

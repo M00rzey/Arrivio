@@ -1,0 +1,60 @@
+.phone {
+  --brown: #51403d;
+  --muted: #72676f;
+  --ice: #eee6eb;
+  --line: #e8e0e1;
+  grid-template-rows: 62px minmax(0,1fr) 72px 70px 34px;
+  background: linear-gradient(var(--paper) calc(100% - 34px), var(--white) 0);
+}
+button:disabled { cursor: default; opacity: 1; filter: none; }
+main { padding: 9px 20px 20px; display: grid; align-content: start; gap: 11px; grid-template-columns: 100%; grid-auto-rows: max-content; }
+.eyebrow { display: flex; align-items: center; justify-content: space-between; font: 700 10px/13px Inter; letter-spacing: 1.2px; text-transform: uppercase; color: var(--brown); }
+header button { width: 38px; height: 38px; display: grid; place-items: center; }
+h1 { margin: 4px 0; font: 600 32px/43px Inter; letter-spacing: -1.216px; overflow-wrap: anywhere; }
+header p { margin: 0; color: var(--muted); font: 400 13px/17px Inter; }
+.pair, footer { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+footer { gap: 10px; }
+.quiet { background: var(--ice); color: var(--brown); box-shadow: none; }
+nav { display: flex; padding: 4px 6px; background: var(--white); border-radius: 25px 25px 0 0; }
+nav :is(button, a) { width: 100%; text-align: center; text-decoration: none; background: transparent; color: var(--muted); font: 600 10px/13px Inter; box-shadow: none; height: 62px; padding: 5px 0 11px; }
+nav span { display: grid; place-items: center; width: 52px; height: 31px; margin: 0 auto 2px; border-radius: 16px; }
+nav [aria-current] { color: var(--navy); }
+nav [aria-current] span { background: var(--navy); }
+
+[role=switch] {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  background: transparent; color: var(--navy); text-align: left;
+  height: auto; min-height: 52px; padding: 7px 0; box-shadow: none; border-radius: 0;
+}
+[role=switch]::after {
+  content: ''; flex: none; width: 43px; height: 26px; border-radius: 13px;
+  background: radial-gradient(circle at 13px center,var(--white) 9.5px,transparent 10px) #e8e0e1;
+}
+[role=switch][aria-checked=true]::after {
+  background: radial-gradient(circle at 30px center,var(--white) 9.5px,transparent 10px) var(--brown);
+}
+
+header .eyebrow .muse-shortcut {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin-left: auto;
+  flex: 0 0 74px;
+  width: 74px;
+  height: 38px;
+  border-radius: 99px;
+  border: 1px solid var(--line);
+  background: var(--white);
+  color: var(--brown);
+  font: 600 12px Inter;
+  text-decoration: none;
+  text-transform: none;
+  letter-spacing: normal;
+}
+header .eyebrow .muse-shortcut.compact { height: 34px; }
+header .eyebrow .muse-shortcut[aria-current] {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: var(--white);
+}

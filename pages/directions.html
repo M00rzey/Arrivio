@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Directions · Arrivio</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="../css/directions.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/event-store.js"></script>
+  <script defer src="../js/plan.js"></script>
+  <script defer src="../js/directions.js"></script>
+  <script defer src="../js/ringing.js"></script>
+</head>
+<body>
+  <div class="phone">
+    <div class="status" aria-hidden="true">
+      9:41
+      <span class="signal"><i></i><i></i><i></i></span>
+      <img src="../assets/directions/Wifi.svg" alt="">
+      <span class="battery"></span>
+    </div>
+    <main>
+      <a id="back" href="schedule.html"><img src="../assets/directions/BackChevron.svg" alt="">Schedule</a>
+      <h1>Directions</h1>
+      <p id="empty">Choose Directions on an event to view its route.</p>
+      <div id="route" hidden>
+        <section class="summary">
+          <div><h2 id="destination"></h2><span id="title"></span></div>
+          <p id="address"></p>
+          <div class="metrics"><strong></strong><span id="leave"></span><span id="wake"></span></div>
+        </section>
+        <div class="heading"><h2>Turn-by-turn</h2><span id="count"></span></div>
+        <div id="steps"></div>
+        <p class="credit">© openrouteservice.org by HeiGIT<br>Map data © OpenStreetMap contributors</p>
+      </div>
+    </main>
+    <div class="home" aria-hidden="true"></div>
+  </div>
+</body>
+</html>

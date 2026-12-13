@@ -1,0 +1,37 @@
+[hidden] { display: none !important; }
+textarea { outline: none; }
+.message:focus-within { outline: 1px solid var(--brown); }
+#send:disabled { opacity: .55; }
+.chatting main > :not(header, #chat) { display: none; }
+.chatting main { grid-template-rows: none; padding-bottom: 9px; }
+#chat { display: grid; gap: 11px; grid-template-columns: 100%; font: 400 13px/17px Inter; overflow-wrap: anywhere; }
+.reply, .found, .bubble { background: var(--ice); padding: 12px 15px; border-radius: 22px; }
+.reply strong { display: flex; align-items: center; gap: 7px; margin-bottom: 5px; }
+#chat small, #next { display: block; color: var(--muted); font: 400 12px/16px Inter; }
+.bubble { background: var(--white); border: 1px solid var(--line); padding-block: 11px; box-shadow: 0 2px 8px #51403d14; }
+#sent { margin-top: 4px; white-space: pre-wrap; }
+#missing { background: #f7e4e5; }
+.dots { display: flex; gap: 6px; }
+.dots i { height: 10px; width: 10px; border-radius: 50%; background: #b79d9b; }
+.dots i:first-child { background: var(--brown); }
+@media (prefers-reduced-motion:no-preference) {
+  .dots i { animation: pulse .9s infinite alternate; }
+  .dots i:nth-child(2) { animation-delay: .2s; }
+  .dots i:last-child { animation-delay: .4s; }
+  @keyframes pulse { 50% { background: var(--brown); transform: translateY(-2px); } }
+}
+.found { display: flex; gap: 11px; padding-left: 12px; min-height: 69px; }
+.found span { display: grid; place-items: center; flex: 0 0 38px; height: 38px; border-radius: 50%; background: var(--navy); margin-top: 3px; }
+.found h2 { font: 700 16px/21px Inter; }
+.found p { margin-top: 1px; color: var(--muted); font: 500 12px/16px Inter; }
+.details { padding-block: 12px; }
+dl { display: grid; gap: 7px; margin: 7px 0; }
+dl div, dt { display: flex; align-items: center; gap: 9px; }
+dl div { justify-content: space-between; min-height: 29px; }
+dt { color: var(--muted); font-weight: 500; flex-shrink: 0; }
+dt img { background: var(--ice); padding: 6px; border-radius: 50%; box-sizing: content-box; }
+dl div:nth-child(2) img { background: #ede5df; }
+dd { margin: 0 5px 0 0; text-align: right; font-weight: 600; }
+#chat .details small { font: 400 11px/15px Inter; }
+footer.paired { grid-template-columns: 1fr 1fr; }
+#event-choice { width: 100%; padding: 10px 14px; font: inherit; color: inherit; background: var(--white); border: 1px solid var(--line); border-radius: 14px; }

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Add / edit event · Arrivio</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="../css/event-editor.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/event-store.js"></script>
+  <script defer src="../js/plan.js"></script>
+  <script defer src="../js/maps-local.js"></script>
+  <script defer src="../js/maps-config.js"></script>
+  <script defer src="../js/maps.js"></script>
+  <script defer src="../js/event-editor.js"></script>
+  <script defer src="../js/time-picker.js"></script>
+  <script defer src="../js/ringing.js"></script>
+</head>
+<body>
+  <div class="phone">
+    <div class="status" aria-hidden="true">
+      9:41
+      <span class="signal"><i></i><i></i><i></i></span>
+      <img src="../assets/Wifi.svg" alt="">
+      <span class="battery"></span>
+    </div>
+    <main>
+      <header>
+        <div class="eyebrow">
+          <a class="action quiet" href="events.html" aria-label="Back"><img src="../assets/Back.svg" alt=""></a>
+          Arrivio &nbsp;/&nbsp; Event draft
+         <a class="muse-shortcut compact" href="muse.html"><img src="../assets/nav/MuseSmall.svg" alt="">Muse</a></div>
+        <h1>Add / edit event</h1>
+        <p>Plan a commute, appointment, or meetup.</p>
+      </header>
+      <a class="action quiet" href="muse.html">Describe it to Muse instead</a>
+      <button disabled class="secondary">Add lunch, dinner or another plan</button>
+      <form id="details" aria-label="Event details">
+        <label>Event title
+          <span><input name="title" autocomplete="off" placeholder="Event title"></span>
+        </label>
+        <label>Destination
+          <span><img src="../assets/fivePin.svg" alt=""><input name="destination" autocomplete="off" placeholder="Enter destination"></span>
+        </label>
+        <div class="row">
+          <label>Date
+            <span><img src="../assets/EventCal.svg" alt=""><input type="date" name="date"></span>
+          </label>
+          <label>Repeat
+            <span>
+              <select name="repeat">
+                <option value="never">Never</option>
+                <option value="daily">Every day</option>
+                <option value="weekly">Every week</option>
+                <option value="monthly">Every month</option>
+              </select>
+            </span>
+          </label>
+        </div>
+        <div class="row time-fields">
+          <label>Start time
+            <button type="button" data-time="start" aria-expanded="false" aria-controls="time-picker">
+              <img src="../assets/EventClock.svg" alt=""><time>8:00 AM</time>
+            </button>
+          </label>
+          <label>End time
+            <button type="button" data-time="end" aria-expanded="false" aria-controls="time-picker">
+              <time>9:00 AM</time>
+            </button>
+          </label>
+        </div>
+        <input type="hidden" name="start" value="08:00">
+        <input type="hidden" name="end" value="09:00">
+        <div id="time-picker" hidden>
+          <div class="wheel-header">
+            <strong></strong>
+            <button type="button" class="quiet">Done</button>
+          </div>
+          <div class="wheels" role="group" aria-label="Select time"></div>
+        </div>
+        <label>Starting location
+          <span><img src="../assets/EventHome.svg" alt=""><input name="origin" autocomplete="off" value="Home · Setapak, Kuala Lumpur"></span>
+        </label>
+        <label>Notes (optional)
+          <span><input name="notes" autocomplete="off" placeholder="Add notes"></span>
+        </label>
+        <small>Missing details? Save a draft to finish later.</small>
+        <button type="button" id="event-alarm" class="quiet" hidden>Set alarm</button>
+        <p role="alert" hidden></p>
+      </form>
+    </main>
+    <footer><button type="button" class="secondary" id="draft">Save as draft</button><button form="details">Save event</button></footer>
+    <nav aria-label="Main navigation">
+      <a href="home.html"><span><img src="../assets/schedule/Home.svg" alt=""></span>Home</a>
+      <a href="schedule.html"><span><img src="../assets/home/Cal.svg" alt=""></span>Schedule</a>
+      <a href="events.html" aria-current="page"><span><img src="../assets/EventsActive.svg" alt=""></span>Events</a>
+      <a href="alarm.html"><span><img src="../assets/nav/Alarm.svg" alt=""></span>Alarm</a>
+      <a href="preferences.html"><span><img src="../assets/home/User.svg" alt=""></span>Profile</a>
+    </nav>
+    <div class="home" aria-hidden="true"></div>
+  </div>
+</body>
+</html>

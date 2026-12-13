@@ -1,0 +1,27 @@
+.progress { display: flex; gap: 6px; }
+.progress i { flex: 1; height: 4px; border-radius: 2px; background: #51403d; }
+.progress i:last-child { background: #e8e0e1; }
+.duration {
+  background: var(--white);
+  border: 1px solid #e8e0e1;
+  border-radius: 22px;
+  padding: 12px 15px 10px;
+  box-shadow: 0 2px 8px #51403d14;
+}
+h2 { margin: 0; font: 600 13px/17px Inter; }
+.controls { display: flex; align-items: center; gap: 12px; margin-top: 5px; }
+.controls button { width: 48px; touch-action: manipulation; }
+.controls button:disabled { opacity: .45; cursor: default; }
+output { flex: 1; text-align: center; font: 700 20px/26px Inter; }
+aside { padding: 13px 15px; }
+aside h2 {
+  font: 700 10px/13px Inter;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #51403d;
+}
+dl { margin: 6px 0; display: grid; gap: 6px; }
+dl div { display: flex; justify-content: space-between; font: 600 13px/17px Inter; }
+dt { font-weight: 500; color: #72676f; }
+dd { margin: 0; }
+aside p { font: 400 11px/15px Inter; }

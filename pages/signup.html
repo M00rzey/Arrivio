@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign up · Arrivio</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/account.css">
+  <link rel="stylesheet" href="../css/signup.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/password.js"></script>
+  <script defer src="../js/signup.js"></script>
+  <script defer src="../js/account.js"></script>
+  <script defer src="../js/event-store.js"></script>
+  <script defer src="../js/plan.js"></script>
+</head>
+<body>
+  <div class="phone">
+    <div class="status" aria-hidden="true">
+      9:41
+      <span class="signal"><i></i><i></i><i></i></span>
+      <img src="../assets/Wifi.svg" alt="">
+      <span class="battery"></span>
+    </div>
+    <main>
+      <header>
+        <nav><a href="../index.html" aria-label="Back to welcome"><img src="../assets/Back.svg" alt=""></a>ARRIVIO &nbsp;/&nbsp; ACCOUNT</nav>
+        <h1>Sign up</h1>
+        <p>Saved in this browser only. Use a test password.</p>
+      </header>
+      <section aria-label="sign up">
+        <div>
+          <label for="email">Email address</label>
+          <div class="field">
+            <input id="email" type="email" placeholder="you@example.com" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+          </div>
+        </div>
+        <p id="email-error" class="error" hidden>Enter a full email address, such as alex@email.com.</p>
+        <div>
+          <label for="password">Create password</label>
+          <div class="field">
+            <input id="password" type="password" autocomplete="new-password" spellcheck="false" aria-describedby="hint" minlength="8" required>
+            <button class="eye" aria-label="Show passwords" aria-pressed="false"><img src="../assets/Eye.svg" alt=""></button>
+          </div>
+        </div>
+        <p id="hint">Use at least 8 characters.</p>
+        <div>
+          <label for="confirm">Confirm password</label>
+          <div class="field">
+            <input id="confirm" type="password" autocomplete="new-password" spellcheck="false" required>
+            <button class="eye" aria-label="Show both passwords" aria-pressed="false"><img src="../assets/Eye.svg" alt=""></button>
+          </div>
+        </div>
+        <p id="confirm-error" class="error" hidden>Passwords do not match.</p>
+        <button id="terms" role="switch" aria-checked="false">
+          <span>Agree to Terms of Use<small>I have read the Privacy Notice.</small></span>
+        </button>
+        <p id="terms-error" class="error" hidden>Agree to the Terms of Use to continue.</p>
+        <aside>
+          <strong><img src="../assets/Lock.svg" alt="">Permissions stay optional</strong>
+          <p>Creating an account does not turn on location, notifications or Muse AI sharing.</p>
+        </aside>
+        <p id="account-status" role="alert"></p>
+        <button class="secondary" id="read" aria-haspopup="dialog">Read the Privacy Notice</button>
+      </section>
+    </main>
+    <footer>
+      <button id="create">Create account</button>
+      <a class="action secondary" href="login.html">Back to login</a>
+    </footer>
+    <div class="home" aria-hidden="true"></div>
+  </div>
+  <dialog id="privacy" aria-labelledby="title">
+    <b>ARRIVIO ALPHA / PRIVACY</b>
+    <h2 id="title">Privacy notice</h2>
+    <p>Arrivio uses your routine and destination to estimate when to get ready and leave.</p>
+    <aside>
+      <strong>You choose what to share</strong>
+      <p>Routing © openrouteservice.org by HeiGIT | Map data © OpenStreetMap contributors</p>
+      <p>Location, calendar access, notifications and Muse sharing are optional. You can change them in Settings &amp; privacy.</p>
+    </aside>
+    <form method="dialog"><button>Back to sign up</button></form>
+  </dialog>
+</body>
+</html>

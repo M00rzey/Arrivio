@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Settings &amp; privacy · Arrivio</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="../css/settings.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/plan.js"></script>
+  <script defer src="../js/settings.js"></script>
+  <script defer src="../js/event-store.js"></script>
+  <script defer src="../js/ringing.js"></script>
+</head>
+<body>
+  <div class="phone">
+    <div class="status" aria-hidden="true">9:41
+      <span class="signal"><i></i><i></i><i></i></span>
+      <img src="../assets/preferences/Wifi.svg" alt=""><span class="battery"></span>
+    </div>
+    <main>
+      <header>
+        <div class="eyebrow"><a class="quiet" href="preferences.html" aria-label="Back to profile"><img src="../assets/preferences/Back.svg" alt=""></a>Arrivio &nbsp;/&nbsp; Preferences <a class="muse-shortcut compact" href="muse.html"><img src="../assets/nav/MuseSmall.svg" alt="">Muse</a></div>
+        <h1>Settings &amp; privacy</h1>
+        <p>Manage permissions and your saved data.</p>
+      </header>
+      <section aria-label="Demo permissions">
+        <button role="switch" aria-checked="false" data-choice="location">
+          <span>Location<small>Use only when planning a commute.</small></span>
+        </button>
+        <button role="switch" aria-checked="false" data-choice="notifications">
+          <span>Notifications<small>Alarm reminders and plan alerts.</small></span>
+        </button>
+        <button role="switch" aria-checked="false" data-choice="muse">
+          <span>Muse AI sharing<small>Only the details you choose to send.</small></span>
+        </button>
+        <button role="switch" aria-checked="true" data-choice="smart">
+          <span>Smart timing updates<small>Up to 5 min automatic; larger changes ask.</small></span>
+        </button>
+      </section>
+      <p id="status" role="status"></p>
+      <a class="action quiet" id="sign-out" href="login.html">Sign out</a>
+    </main>
+    <footer><button class="danger" id="remove" aria-haspopup="dialog">Delete my data…</button></footer>
+    <nav aria-label="Main navigation">
+      <a href="home.html"><span><img src="../assets/preferences/Home.svg" alt=""></span>Home</a>
+      <a href="schedule.html"><span><img src="../assets/preferences/Cal.svg" alt=""></span>Schedule</a>
+      <a href="events.html"><span><img src="../assets/preferences/List.svg" alt=""></span>Events</a>
+      <a href="alarm.html"><span><img src="../assets/nav/Alarm.svg" alt=""></span>Alarm</a>
+      <a href="preferences.html" aria-current="page"><span><img src="../assets/preferences/User1.svg" alt=""></span>Profile</a>
+    </nav>
+    <div class="home" aria-hidden="true"></div>
+  </div>
+  <dialog id="deletion" aria-labelledby="title" aria-describedby="description">
+    <b>SETTINGS / SAVED DATA</b>
+    <h2 id="title">Delete saved data?</h2>
+    <p id="description">This deletes your local account and its events, alarms, drafts, profile, routines and settings from this browser.</p>
+    <strong>This can’t be undone.</strong>
+    <button class="secondary" autofocus id="keep">Keep my data</button>
+    <button class="danger" id="confirm">Delete all data</button>
+  </dialog>
+</body>
+</html>

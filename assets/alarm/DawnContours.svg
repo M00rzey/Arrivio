@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="187" height="155" viewBox="0 0 187 155" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Dawn contours" clip-path="url(#clip0_0_19)">
+<path id="Vector" d="M132 92C144.15 92 154 82.1503 154 70C154 57.8497 144.15 48 132 48C119.85 48 110 57.8497 110 70C110 82.1503 119.85 92 132 92Z" fill="#9A8D96" fill-opacity="0.19"/>
+<path id="Vector_2" d="M173 70C173 92.6437 154.644 111 132 111C109.356 111 91 92.6437 91 70C91 47.3563 109.356 29 132 29C154.644 29 173 47.3563 173 70Z" stroke="#B0A6A7" stroke-opacity="0.27"/>
+<path id="Vector_3" d="M190 70C190 102.033 164.033 128 132 128C99.9675 128 74 102.033 74 70C74 37.9675 99.9675 12 132 12C164.033 12 190 37.9675 190 70Z" stroke="#B0A6A7" stroke-opacity="0.2"/>
+<path id="Vector_4" d="M209 70C209 112.526 174.526 147 132 147C89.4741 147 55 112.526 55 70C55 27.4741 89.4741 -7 132 -7C174.526 -7 209 27.4741 209 70Z" stroke="#B0A6A7" stroke-opacity="0.17"/>
+<path id="Vector_5" d="M228 70C228 123.019 185.019 166 132 166C78.9807 166 36 123.019 36 70C36 16.9807 78.9807 -26 132 -26C185.019 -26 228 16.9807 228 70Z" stroke="#B0A6A7" stroke-opacity="0.14"/>
+<path id="Vector_6" d="M132 55V70L143 78" stroke-width="2" stroke-linecap="round" stroke="#E8D9DF"/>
+<path id="Vector_7" d="M93 40C94.6569 40 96 38.6569 96 37C96 35.3431 94.6569 34 93 34C91.3431 34 90 35.3431 90 37C90 38.6569 91.3431 40 93 40Z" fill="#B79D9B"/>
+<path id="Vector_8" d="M154 125C155.657 125 157 123.657 157 122C157 120.343 155.657 119 154 119C152.343 119 151 120.343 151 122C151 123.657 152.343 125 154 125Z" fill="#D6C5CE"/>
+</g>
+<defs>
+<clipPath id="clip0_0_19">
+<rect width="187" height="155" fill="white"/>
+</clipPath>
+</defs>
+</svg>

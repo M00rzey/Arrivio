@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Set smart alarm · Arrivio</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="../css/alarm.css?v=2">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/event-store.js?v=2"></script>
+  <script defer src="../js/plan.js"></script>
+  <script defer src="../js/alarm.js?v=7"></script>
+  <script defer src="../js/ringing.js?v=5"></script>
+</head>
+<body>
+  <div class="phone">
+    <div class="status" aria-hidden="true">
+      9:41
+      <span class="signal"><i></i><i></i><i></i></span>
+      <img src="../assets/alarm/Wifi.svg" alt="">
+      <span class="battery"></span>
+    </div>
+    <main>
+      <header>
+        <div class="eyebrow"><a class="quiet" id="back" href="events.html" aria-label="Back to events"><img src="../assets/alarm/Back.svg" alt=""></a>Arrivio &nbsp;/&nbsp; Alarm <a class="muse-shortcut compact" href="muse.html"><img src="../assets/nav/MuseSmall.svg" alt="">Muse</a></div>
+        <h1>Set smart alarm</h1>
+        <button id="pick-event" class="secondary" aria-haspopup="dialog">
+          <span><small>Choose event</small><span id="event"></span></span>
+          <span aria-hidden="true">▾</span>
+        </button>
+      </header>
+      <div id="alarm-list" aria-label="Alarms for this event"></div>
+      <section class="preview">
+        <img src="../assets/alarm/DawnContours.svg" alt="">
+        <div class="eyebrow">Manual override</div>
+        <output id="time" aria-live="polite"></output>
+        <strong id="title"></strong>
+        <p id="trip"></p>
+      </section>
+      <h2>Choose your wake-up time</h2>
+      <section class="picker">
+        <div>Hour<div class="control"><button aria-label="Decrease hour" data-change="-60">−</button><output id="hour"></output><button aria-label="Increase hour" data-change="60">+</button></div></div>
+        <div>Minute<div class="control"><button aria-label="Decrease minute" data-change="-1">−</button><output id="minute"></output><button aria-label="Increase minute" data-change="1">+</button></div></div>
+        <div>AM / PM<div class="control period"><button id="am">AM</button><button id="pm">PM</button></div></div>
+      </section>
+      <button role="switch" id="enabled" aria-checked="true"><span>Alarm enabled<small>Keep Arrivio open and your device volume on.</small></span></button>
+      <button role="switch" id="smart" aria-checked="true"><span>Smart timing updates<small>Up to 5 min can update automatically. Larger shifts ask first.</small></span></button>
+      <label for="sound">Sound</label>
+      <div class="sound"><img src="../assets/alarm/Sound.svg" alt=""><select id="sound"><option>Gentle Chime</option><option>Soft Bells</option><option>Morning Birds</option></select><button type="button" id="preview-sound" class="quiet">Preview</button></div>
+      <p id="repeat"></p>
+      <button id="undo">Undo last timing change &nbsp;›</button>
+      <button id="notify" class="secondary">Enable browser notifications</button>
+      <small id="notification-status" role="status"></small>
+      <p role="alert" hidden></p>
+    </main>
+    <footer><div id="alarm-status" role="status" aria-atomic="true"></div><button class="secondary" id="delete-alarm" hidden>Delete alarm</button><button id="save">Save alarm</button></footer>
+    <nav aria-label="Main navigation">
+      <a href="home.html"><span><img src="../assets/alarm/Home.svg" alt=""></span>Home</a>
+      <a href="schedule.html"><span><img src="../assets/alarm/Cal.svg" alt=""></span>Schedule</a>
+      <a href="events.html"><span><img src="../assets/nav/List.svg" alt=""></span>Events</a>
+      <button disabled aria-current="page"><span><img src="../assets/nav/AlarmActive.svg" alt=""></span>Alarm</button>
+      <a href="preferences.html"><span><img src="../assets/alarm/User.svg" alt=""></span>Profile</a>
+    </nav>
+    <div class="home" aria-hidden="true"></div>
+  </div>
+  <dialog id="delete-confirm" aria-labelledby="delete-title" aria-describedby="delete-detail">
+    <h2 id="delete-title">Delete alarm?</h2>
+    <p id="delete-detail"></p>
+    <div class="pair">
+      <button class="secondary" id="keep-alarm" autofocus>Cancel</button>
+      <button id="remove-alarm">Delete</button>
+    </div>
+  </dialog>
+  <dialog id="event-picker" aria-labelledby="picker-title">
+    <h2 id="picker-title">Choose an event</h2>
+    <div id="options"></div>
+    <button id="cancel" class="quiet">Cancel</button>
+  </dialog>
+</body>
+</html>

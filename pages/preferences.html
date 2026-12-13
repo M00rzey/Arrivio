@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile &amp; routine · Arrivio</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="../css/preferences.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/plan.js"></script>
+  <script defer src="../js/maps-local.js"></script>
+  <script defer src="../js/maps-config.js"></script>
+  <script defer src="../js/maps.js"></script>
+  <script defer src="../js/preferences.js"></script>
+  <script defer src="../js/event-store.js"></script>
+  <script defer src="../js/ringing.js"></script>
+</head>
+<body>
+  <div class="phone">
+    <div class="status" aria-hidden="true">9:41
+      <span class="signal"><i></i><i></i><i></i></span>
+      <img src="../assets/preferences/Wifi.svg" alt=""><span class="battery"></span>
+    </div>
+    <main>
+      <header>
+        <div class="eyebrow">Arrivio &nbsp;/&nbsp; Preferences
+          <a class="muse-shortcut" href="muse.html"><img src="../assets/nav/Muse.svg" alt="">Muse</a>
+        </div>
+        <h1>Profile &amp; routine</h1>
+        <p>Your routine, your decisions.</p>
+      </header>
+      <button class="card" id="person">
+        <strong><img src="../assets/preferences/User.svg" alt=""><span id="name"></span></strong>
+        <span id="address"></span>
+        <span class="line">Default transport<b id="mode"></b></span>
+      </button>
+      <button class="card" id="routine">
+        <span class="eyebrow">Saved morning routine</span>
+        <span class="line">Preparation<b id="preparation"></b></span>
+        <span class="line">Breakfast<b id="breakfast"></b></span>
+        <span class="line">Arrival buffer<b id="buffer"></b></span>
+      </button>
+      <aside>
+        <strong><img src="../assets/preferences/Clock.svg" alt="">Preparation usually takes 35 min</strong>
+        <p id="suggestion"></p>
+      </aside>
+      <div class="pair" id="actions">
+        <button disabled title="Alarm integration coming later">Approve +5 min</button>
+        <button class="secondary" id="later">Not now</button>
+      </div>
+      <button hidden class="secondary" id="restore">Show suggestion again</button>
+      <section class="card">
+        <div class="eyebrow">Sample prep by weekday<output aria-live="polite"></output></div>
+        <div id="days" role="group" aria-label="Sample preparation times"></div>
+      </section>
+    </main>
+    <footer>
+      <a class="action secondary" href="settings.html">Settings &amp; privacy</a>
+      <button id="edit">Edit profile</button>
+    </footer>
+    <nav aria-label="Main navigation">
+      <a href="home.html"><span><img src="../assets/preferences/Home.svg" alt=""></span>Home</a>
+      <a href="schedule.html"><span><img src="../assets/preferences/Cal.svg" alt=""></span>Schedule</a>
+      <a href="events.html"><span><img src="../assets/preferences/List.svg" alt=""></span>Events</a>
+      <a href="alarm.html"><span><img src="../assets/nav/Alarm.svg" alt=""></span>Alarm</a>
+      <button disabled aria-current="page"><span><img src="../assets/preferences/User1.svg" alt=""></span>Profile</button>
+    </nav>
+    <div class="home" aria-hidden="true"></div>
+  </div>
+  <dialog id="editor" aria-labelledby="edit-title">
+    <form>
+      <h2 id="edit-title">Edit profile</h2>
+      <label>Nickname<input name="nickname" required maxlength="50" pattern=".*\S.*"></label>
+      <label>Home location<input name="address" placeholder="Choose a location"></label>
+      <fieldset><legend>Default transport</legend><div id="modes"></div></fieldset>
+      <fieldset id="durations"><legend>Morning routine</legend></fieldset>
+      <p role="alert" hidden></p>
+      <div class="pair"><button type="button" id="cancel" class="secondary">Cancel</button><button>Save changes</button></div>
+    </form>
+  </dialog>
+</body>
+</html>

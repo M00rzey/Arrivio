@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alarm preview · Arrivio</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/event-store.js"></script>
+  <script defer src="../js/plan.js"></script>
+  <script defer src="../js/ringing.js"></script>
+  <script defer src="../js/alarm-preview.js"></script>
+</head>
+<body>
+  <dialog open id="alarm-preview" aria-labelledby="preview-title">
+      <div class="status" aria-hidden="true">
+        9:41<span class="signal"><i></i><i></i><i></i></span>
+        <img src="../assets/alarm-preview/Wifi.svg" alt=""><span class="battery"></span>
+      </div>
+      <div class="ring-body">
+        <div class="ring-label">Arrivio &nbsp;/&nbsp; Alarm preview</div>
+        <div id="preview-title" tabindex="-1" autofocus>Time to wake up</div>
+        <div class="ring-intro">Today’s morning plan is ready.</div>
+        <div class="ring-art" aria-hidden="true">
+          <img src="../assets/alarm-preview/Ellipse.svg" alt="">
+          <img src="../assets/alarm-preview/Ellipse1.svg" alt="">
+          <img src="../assets/alarm-preview/Ellipse2.svg" alt="">
+          <img src="../assets/alarm-preview/Bell.svg" alt="">
+        </div>
+        <div class="ring-label">Smart alarm is ringing</div>
+        <div class="ring-time">6:35 AM</div>
+        <div class="ring-sound">Gentle Chime</div>
+        <div class="ring-caption" role="status">Audio simulated · visual alarm active</div>
+        <div class="ring-plan">
+          <div>Lecture · LT12 · Today, 8:00 AM</div><div>Prepare + breakfast 45 min</div><div>Leave 7:20 AM · Arrive 7:50 AM</div>
+        </div>
+      </div>
+      <div class="ring-actions">
+        <button type="button">Snooze 5 min</button>
+        <button type="button">Stop alarm · I’m awake</button>
+      </div>
+      <div class="home" aria-hidden="true"></div>
+  </dialog>
+</body>
+</html>

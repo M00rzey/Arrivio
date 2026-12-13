@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muse AI assistant · Arrivio</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="../css/muse.css">
+  <link rel="stylesheet" href="../css/muse-chat.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/event-store.js"></script>
+  <script defer src="../js/plan.js"></script>
+  <script defer src="../js/maps-local.js"></script>
+  <script defer src="../js/maps-config.js"></script>
+  <script defer src="../js/maps.js"></script>
+  <script defer src="../js/muse.js?v=2"></script>
+  <script defer src="../js/ringing.js"></script>
+</head>
+<body>
+  <div class="phone">
+    <div class="status" aria-hidden="true">
+      9:41
+      <span class="signal"><i></i><i></i><i></i></span>
+      <img src="../assets/Wifi.svg" alt="">
+      <span class="battery"></span>
+    </div>
+    <main>
+      <header>
+        <div class="eyebrow">
+          <a href="home.html" class="action quiet" aria-label="Back"><img src="../assets/Back.svg" alt=""></a>
+          Arrivio &nbsp;/&nbsp; Muse
+         <span class="muse-shortcut compact" aria-current="page"><img src="../assets/nav/MuseActive.svg" alt="">Muse</span></div>
+        <h1>Muse AI assistant</h1>
+        <p>Simulated AI · Review before saving</p>
+      </header>
+      <section class="prompt">
+        <img src="../assets/muse/MuseOrbit.svg" alt="">
+        <div class="eyebrow">Plan with Muse</div>
+        <h2>What are you <br>planning?</h2>
+        <p>Plan an event or ask me to set an alarm.</p>
+      </section>
+      <button class="example secondary">
+        <span class="badge"><img src="../assets/muse/ExampleConversation.svg" alt=""></span>
+        <span><span class="eyebrow">Try an example</span>“Lecture at LT12 tomorrow at 8 AM.”</span>
+        <img src="../assets/muse/UseExample.svg" alt="">
+      </button>
+      <label>Message Muse
+        <span class="message">
+          <img src="../assets/muse/Muse.svg" alt="">
+          <textarea enterkeyhint="send" rows="1" placeholder="Lecture at LT12 tomorrow at 8 AM."></textarea>
+        </span>
+      </label>
+      <aside>
+        <span class="badge"><img src="../assets/muse/PreparationTrends.svg" alt=""></span>
+        <div>
+          <h2>Routine insights</h2>
+          <p>See how long you usually take to get ready.</p>
+        </div>
+      </aside>
+      <div id="chat" aria-live="polite" hidden>
+        <section class="reply">
+          <strong><img src="../assets/muse/Chat.svg" alt="">Muse</strong>
+          <p></p>
+        </section>
+        <section class="found" hidden>
+          <span><img src="../assets/muse/MuseSparkle.svg" alt=""></span>
+          <div><h2>I found the event details</h2><p>Check the location and time before saving.</p></div>
+        </section>
+        <section class="bubble"><div class="eyebrow">You</div><p id="sent"></p></section>
+        <select id="event-choice" aria-label="Choose an event to review" hidden></select>
+        <section class="reply" id="reading">
+          <strong><img src="../assets/muse/Chat.svg" alt="">Muse is extracting details</strong>
+          <small>Looking for an event, destination, date and times.</small>
+        </section>
+        <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+        <section class="reply" id="missing" hidden>
+          <strong><img src="../assets/muse/Alert.svg" alt="">Start time missing</strong>
+          <small>You can try the complete example or enter the event manually.</small>
+        </section>
+        <section class="bubble details" hidden>
+          <div class="eyebrow">Extracted · Not saved</div>
+          <dl>
+            <div><dt><img src="../assets/muse/ExtractedEventField.svg" alt="">Event</dt><dd id="title"></dd></div>
+            <div><dt><img src="../assets/muse/ExtractedEventField1.svg" alt="">Destination</dt><dd id="place"></dd></div>
+            <div><dt><img src="../assets/muse/ExtractedEventField2.svg" alt="">Date</dt><dd id="date"></dd></div>
+            <div><dt><img src="../assets/muse/ExtractedEventField3.svg" alt="">Start time</dt><dd id="start"></dd></div>
+            <div><dt><img src="../assets/muse/ExtractedEventField3.svg" alt="">End time</dt><dd id="end"></dd></div>
+          </dl>
+          <small>Your saved home and routine will be used.</small>
+        </section>
+        <p id="next" role="status" hidden>Confirm to save this event to Schedule.</p>
+      </div>
+    </main>
+    <footer>
+      <button hidden id="revise" class="secondary">Edit request</button>
+      <button hidden id="set-alarm">Set alarm</button>
+      <button hidden id="done">Done</button>
+      <button id="send" disabled>Send request</button>
+      <button hidden id="cancel" class="secondary">Cancel request</button>
+      <button hidden id="manual" class="secondary">Enter manually</button>
+      <button hidden id="retry">Retry example</button>
+      <button hidden id="edit" class="secondary">Edit details</button>
+      <button hidden id="confirm">Confirm details</button>
+    </footer>
+    <nav aria-label="Main navigation">
+      <a href="home.html"><span><img src="../assets/schedule/Home.svg" alt=""></span>Home</a>
+      <a href="schedule.html"><span><img src="../assets/home/Cal.svg" alt=""></span>Schedule</a>
+      <a href="events.html"><span><img src="../assets/home/List.svg" alt=""></span>Events</a>
+      <a href="alarm.html"><span><img src="../assets/nav/Alarm.svg" alt=""></span>Alarm</a>
+      <a href="preferences.html"><span><img src="../assets/home/User.svg" alt=""></span>Profile</a>
+    </nav>
+    <div class="home" aria-hidden="true"></div>
+  </div>
+</body>
+</html>

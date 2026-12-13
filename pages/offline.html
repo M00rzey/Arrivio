@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>You’re offline · Arrivio</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="../css/transport.css">
+  <script defer src="../js/storage.js"></script>
+  <script defer src="../js/plan.js"></script>
+  <script defer src="../js/event-store.js"></script>
+  <link rel="stylesheet" href="../css/offline.css">
+  <script defer src="../js/ringing.js"></script>
+</head>
+<body>
+  <div class="phone">
+    <div class="status" aria-hidden="true">
+      9:41
+      <span class="signal"><i></i><i></i><i></i></span>
+      <img src="../assets/offline/Wifi.svg" alt="">
+      <span class="battery"></span>
+    </div>
+    <main>
+      <header>
+        <div class="eyebrow">
+          <a href="home.html" class="back quiet" aria-label="Back to Home"><img src="../assets/offline/Back.svg" alt=""></a>
+          Arrivio &nbsp;/&nbsp; Connection
+          <a href="muse.html" class="muse-shortcut compact"><img src="../assets/offline/MuseSparkle.svg" alt="">Muse</a>
+        </div>
+        <h1>You’re offline</h1>
+        <p>Your confirmed morning plan is still saved.</p>
+      </header>
+      <section class="warning">
+        <strong><img src="../assets/offline/Wifi1.svg" alt="">Traffic and Muse AI unavailable</strong>
+        <p>No timing changes have been made. Saved estimates may be outdated.</p>
+      </section>
+      <section class="saved-plan">
+        <img src="../assets/offline/DawnContours.svg" alt="">
+        <div class="eyebrow">Smart alarm · Confirmed</div>
+        <b>6:35 AM</b>
+        <strong>Lecture · LT12</strong>
+        <small>Tomorrow • 8:00 AM · Car</small>
+        <div>Leave home <time>7:20 AM</time></div>
+        <div>Arrive · 10 min early <time>7:50 AM</time></div>
+      </section>
+      <section class="available">
+        <strong>What still works</strong>
+        <p>Your routine, event details and saved alarm remain visible. You can adjust the alarm manually.</p>
+      </section>
+    </main>
+    <footer>
+      <a class="action" href="home.html">Try reconnecting</a>
+      <a class="action secondary" href="schedule.html">View saved plan</a>
+      <a class="action quiet" href="alarm.html">Adjust alarm</a>
+    </footer>
+    <nav aria-label="Main navigation">
+      <a href="home.html" aria-current="page"><span><img src="../assets/offline/Home.svg" alt=""></span>Home</a>
+      <a href="schedule.html"><span><img src="../assets/offline/Cal.svg" alt=""></span>Schedule</a>
+      <a href="events.html"><span><img src="../assets/offline/List.svg" alt=""></span>Events</a>
+      <a href="alarm.html"><span><img src="../assets/offline/AlarmClock.svg" alt=""></span>Alarm</a>
+      <a href="preferences.html"><span><img src="../assets/offline/User.svg" alt=""></span>Profile</a>
+    </nav>
+    <div class="home" aria-hidden="true"></div>
+  </div>
+</body>
+</html>

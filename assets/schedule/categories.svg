@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <g id="cap"><path d="M1 8 12 3 23 8 12 13Z M5 10v6q7 6 14 0v-6M2 9v8"/></g>
+  <g id="book"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></g>
+  <g id="racket"><ellipse cx="15" cy="9" rx="6" ry="8" transform="rotate(40 15 9)"/><path d="m10 15-7 7m6-6-1-5m1 5 5 1M13 7l4 4m0-5-5 6"/></g>
+  <g id="weights"><path d="M7 12h10M3 8v8m18-8v8"/><rect x="5" y="5" width="3" height="14" rx="1"/><rect x="16" y="5" width="3" height="14" rx="1"/></g>
+  <g id="ball"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2v20M5 5q7 7 0 14M19 5q-7 7 0 14"/></g>
+  <g id="meal"><path d="M3 3v6q3 4 6 0V3M6 3v18M19 21V3q-5 2-5 11h5"/></g>
+  <g id="cake"><path d="M2 21h20V10H2Zm0-7q3 5 7 0 3 5 6 0 4 5 7 0M12 10V7m0-3V2"/></g>
+  <g id="health"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6Z"/></g>
+  <g id="bag"><path d="M4 7h16l1 14H3Zm4 2V6a4 4 0 0 1 8 0v3"/></g>
+  <g id="music"><path d="M9 17V5l12-3v13M9 9l12-3"/><ellipse cx="6" cy="18" rx="3" ry="2.5"/><ellipse cx="18" cy="15" rx="3" ry="2.5"/></g>
+  <g id="case"><rect x="2" y="7" width="20" height="14" rx="3"/><path d="M8 7V4h8v3M2 12q10 4 20 0M12 13v3"/></g>
+  <g id="plane"><path d="m2 10 8 1-4-8h3l6 8h5q4 1 0 3h-5l-6 7H6l4-7H4l-2 2Z"/></g>
+  <g id="house"><path d="M2 11 12 2l10 9M5 9v12h5v-7h4v7h5V9"/></g>
+  <g id="pin"><path d="M12 22S4 14 4 9a8 8 0 0 1 16 0q0 5-8 13Z"/><circle cx="12" cy="9" r="3"/></g>
+</svg>

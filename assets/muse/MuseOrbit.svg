@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="106" height="124" viewBox="0 0 106 124" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Muse orbit">
+<rect width="106" height="124" rx="16" fill="#30333A"/>
+<circle id="Orbit 1" opacity="0.95" cx="53" cy="62" r="22.5" fill="#51403D" stroke="#B79D9B"/>
+<circle id="Orbit 2" opacity="0.42" cx="53" cy="62" r="36.5" stroke="#B79D9B"/>
+<circle id="Orbit 3" opacity="0.24" cx="53" cy="62" r="48.5" stroke="#B79D9B"/>
+<g id="Muse sparkle">
+<path id="Vector" d="M52.5 50.4167C53.225 57.425 56.7292 60.8083 63.375 62.5C56.7292 64.1917 53.225 67.575 52.5 74.5833C51.775 67.575 48.2708 64.1917 41.625 62.5C48.2708 60.8083 51.775 57.425 52.5 50.4167Z" stroke-width="1.99375" stroke-linecap="round" stroke-linejoin="round" stroke="#FFFDFC"/>
+</g>
+<rect id="Orbit accent" x="73" y="31" width="6" height="6" rx="3" fill="#9A8D96"/>
+</g>
+</svg>

@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Extracted event field" clip-path="url(#clip0_0_12)">
+<path id="Vector" d="M7.5 1.25V3.125M7.5 11.875V13.75M1.25 7.5H3.125M11.875 7.5H13.75M3.125 3.125L4.375 4.375M10.625 10.625L11.875 11.875M3.125 11.875L4.375 10.625M10.625 4.375L11.875 3.125M10 7.5C10 8.16304 9.73661 8.79893 9.26777 9.26777C8.79893 9.73661 8.16304 10 7.5 10C6.83696 10 6.20107 9.73661 5.73223 9.26777C5.26339 8.79893 5 8.16304 5 7.5C5 6.83696 5.26339 6.20107 5.73223 5.73223C6.20107 5.26339 6.83696 5 7.5 5C8.16304 5 8.79893 5.26339 9.26777 5.73223C9.73661 6.20107 10 6.83696 10 7.5Z" stroke-width="1.03125" stroke-linecap="round" stroke-linejoin="round" stroke="#51403D"/>
+</g>
+<defs>
+<clipPath id="clip0_0_12">
+<rect width="15" height="15" fill="white"/>
+</clipPath>
+</defs>
+</svg>
